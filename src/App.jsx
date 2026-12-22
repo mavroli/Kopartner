@@ -40,7 +40,7 @@ function App() {
     (s[1] + " " + s[2]).toLowerCase().includes(query.toLowerCase())
   ), [filter, query]);
 
-  const appUrl = "https://play.google.com/store/apps/details?id=com.kopartner";
+  const appUrl = "https://mavroli.com/kopartner/";
   const email = "mailto:help@kopartner.in";
   const showNotice = (message) => {
     setToast(message);
@@ -69,7 +69,7 @@ function App() {
             <div className="kicker"><i></i> YOUR PLANS, YOUR PEOPLE</div>
             <h1>Find the right<br/>partner for <em>your plans.</em></h1>
             <p>Discover companions for events, travel, activities, dinners and everyday social plans. A little company can make an experience even better.</p>
-            <div className="hero-buttons"><a className="btn btn-dark" href="#services">Explore services <b>↗</b></a><a className="btn btn-outline" href={appUrl} target="_blank" rel="noreferrer">Get the app <b>↓</b></a></div>
+            <div className="hero-buttons"><a className="btn btn-dark" href="#services">Explore services <b>↗</b></a><a className="btn btn-outline" href={appUrl} target="_blank" rel="noreferrer">Visit KoPartner <b>↗</b></a></div>
             <div className="hero-metrics"><div><strong>1,000+</strong><small>Companions*</small></div><span></span><div><strong>25+</strong><small>Cities*</small></div><span></span><div><strong>4.8/5</strong><small>Average rating*</small></div></div>
             <small className="metric-note">*Platform figures displayed on KoPartner.rent; confirm current figures before publication.</small>
           </div>
@@ -119,10 +119,10 @@ function App() {
 
       <section className="faq section" id="faq"><div className="faq-intro"><div className="kicker">HERE TO HELP</div><h2>Questions?<br/><em>Let's clear things up.</em></h2><p>Find quick answers about discovering companions and joining KoPartner.</p><a className="under-link" href="mailto:help@kopartner.in">Email support <b>↗</b></a></div><div className="faq-list">{faqs.map(([q,a],i)=><div className={faq===i?"faq-row faq-open":"faq-row"} key={q}><button onClick={()=>setFaq(faq===i?-1:i)} aria-expanded={faq===i}><span>{q}</span><b>{faq===i?"−":"+"}</b></button>{faq===i&&<p>{a}</p>}</div>)}</div></section>
 
-      <section className="final-cta"><div className="section final-inner"><div className="kicker kicker-light">YOUR NEXT EXPERIENCE IS WAITING</div><h2>Find your people.<br/><em>Make a plan.</em></h2><p>Download KoPartner and discover companions for the things you love doing.</p><a href={appUrl} target="_blank" rel="noreferrer" className="btn btn-lime">Get started with KoPartner <b>↗</b></a></div></section>
+      <section className="final-cta"><div className="section final-inner"><div className="kicker kicker-light">YOUR NEXT EXPERIENCE IS WAITING</div><h2>Find your people.<br/><em>Make a plan.</em></h2><p>Visit KoPartner to continue and discover companions for the things you love doing.</p><a href={appUrl} target="_blank" rel="noreferrer" className="btn btn-lime">Get started with KoPartner <b>↗</b></a></div></section>
     </main>
 
-    <footer className="footer"><div className="section footer-main"><div className="footer-brand"><a className="logo logo-light" href="#home"><span className="logo-mark">K</span><span>KoPartner<small>REAL PEOPLE. SHARED EXPERIENCES.</small></span></a><p>Discover. Connect. Book. Enjoy.</p></div><div className="footer-col"><small>EXPLORE</small><a href="#services">Services</a><a href="#how">How it works</a><a href="#partners">Become a KoPartner</a></div><div className="footer-col"><small>SUPPORT</small><a href="#faq">FAQs</a><a href="mailto:help@kopartner.in">help@kopartner.in</a><a href="tel:+918796371910">+91 87963 71910</a></div><div className="footer-col"><small>PLATFORM</small><a href={appUrl} target="_blank" rel="noreferrer">Android app ↗</a><a href="https://kopartner.in/" target="_blank" rel="noreferrer">KoPartner.in ↗</a><a href="#home">Back to top ↑</a></div></div><div className="section footer-bottom"><span>© {new Date().getFullYear()} KoPartner. All rights reserved.</span><span>Professional companionship. Respectful connections.</span></div></footer>
+    <footer className="footer"><div className="section footer-main"><div className="footer-brand"><a className="logo logo-light" href="#home"><span className="logo-mark">K</span><span>KoPartner<small>REAL PEOPLE. SHARED EXPERIENCES.</small></span></a><p>Discover. Connect. Book. Enjoy.</p></div><div className="footer-col"><small>EXPLORE</small><a href="#services">Services</a><a href="#how">How it works</a><a href="#partners">Become a KoPartner</a></div><div className="footer-col"><small>SUPPORT</small><a href="#faq">FAQs</a><a href="mailto:help@kopartner.in">help@kopartner.in</a><a href="tel:+918796371910">+91 87963 71910</a></div><div className="footer-col"><small>PLATFORM</small><a href={appUrl} target="_blank" rel="noreferrer">KoPartner portal ↗</a><a href={appUrl} target="_blank" rel="noreferrer">KoPartner portal ↗</a><a href="#home">Back to top ↑</a></div></div><div className="section footer-bottom"><span>© {new Date().getFullYear()} KoPartner. All rights reserved.</span><span>Professional companionship. Respectful connections.</span></div></footer>
     {toast && <div className="toast" role="status">{toast}</div>}
   </div>;
 }
