@@ -1,0 +1,15 @@
+# KoPartner
+
+> KoPartner is a platform for discovering companions for social activities, outings, events, travel, and selected everyday support services in India.
+
+Base URL: https://kopartner.rent/
+
+KoPartner's public website introduces its service categories, explains how the platform works, and provides information for people interested in joining as KoPartners. Service availability and current terms should always be checked on the live website.
+
+## Main website
+
+- [KoPartner homepage](https://kopartner.rent/): Main website and platform overview.
+- [Services](https://kopartner.rent/#services): Public overview of listed service categories.
+- [How it works](https://kopartner.rent/#how): Overview of the discovery and booking journey.
+- [Become a KoPartner](https://kopartner.rent/#partners): Information for people interested in offering services.
+- [Frequently asked questions](https://kopartner.rent/#faq): General platform information.
