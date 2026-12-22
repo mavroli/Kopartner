@@ -63,3 +63,11 @@ kopartner-rent-production/
 ├── wrangler.jsonc
 └── README.md
 ```
+
+
+## GitHub Pages deployment
+This repository is configured for the project site path `/KoPartner/`.
+1. Upload **all files and folders**, including `src/`, `public/`, and `.github/workflows/deploy.yml`.
+2. In GitHub, open Settings → Pages and set Build and deployment → Source to **GitHub Actions**.
+3. Push/commit to `main`. The workflow builds the React app into `dist/` and deploys that folder.
+4. Open the published Pages URL shown in the workflow deployment environment.
